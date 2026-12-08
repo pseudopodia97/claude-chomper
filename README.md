@@ -201,7 +201,7 @@ The fields this script reads:
 python3 -m unittest discover -s tests -v
 ```
 
-The tests use only the standard library. They run the real script against sample sessions in a temporary folder, so your own `~/.claude` is never touched. They cover broken and empty input, every readout, the prompt counter, the burn rate, state clean-up and the installer. GitHub Actions runs them on Linux with Python 3.9 to 3.14, and on macOS.
+The tests use only the standard library. They run the real script against sample sessions in a temporary folder, so your own `~/.claude` is never touched. They cover broken and empty input, every readout, the prompt counter, the burn rate, state clean-up and the installer. GitHub Actions runs them on Linux with Python 3.9 to 3.14, and on macOS. Python 3.9 matters because it's the `python3` that comes with macOS.
 
 `docs/preview.png` is the script's real output. `python3 scripts/preview.py` rebuilds `docs/preview.html` from three sample sessions, and the image is a screenshot of that page.
 
