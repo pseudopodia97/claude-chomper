@@ -1,0 +1,39 @@
+{
+  "session_id": "example-nearly-full",
+  "transcript_path": "",
+  "cwd": "/tmp/my-app",
+  "model": {
+    "id": "claude-opus-5-5",
+    "display_name": "Opus 5.5"
+  },
+  "workspace": {
+    "current_dir": "/tmp/my-app",
+    "project_dir": "/tmp/my-app"
+  },
+  "version": "2.1.336",
+  "cost": {
+    "total_cost_usd": 4.93,
+    "total_duration_ms": 5400000,
+    "total_api_duration_ms": 1630000,
+    "total_lines_added": 612,
+    "total_lines_removed": 140
+  },
+  "context_window": {
+    "total_input_tokens": 2210,
+    "total_output_tokens": 940,
+    "context_window_size": 200000,
+    "used_percentage": 86,
+    "remaining_percentage": 14,
+    "current_usage": {
+      "input_tokens": 2210,
+      "output_tokens": 940,
+      "cache_creation_input_tokens": 3100,
+      "cache_read_input_tokens": 166690
+    }
+  },
+  "rate_limits": {
+    "five_hour": {
+      "used_percentage": 78
+    }
+  }
+}

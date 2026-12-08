@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Rebuilt by scripts/preview.py; only the screenshot is kept.
+docs/preview.html
